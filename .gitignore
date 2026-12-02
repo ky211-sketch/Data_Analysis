@@ -2,4 +2,4 @@ venv/
 numpy/
 matplotlib/
 pandas/
-sklearn/
+Sklearn/

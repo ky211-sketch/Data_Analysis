@@ -1,4 +1,5 @@
-venv
-numpy.ipynb
-matplotlib.ipynb
-pandas.ipynb
+venv/
+numpy/
+matplotlib/
+pandas/
+sklearn/

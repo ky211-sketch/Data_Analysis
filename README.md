@@ -3,11 +3,11 @@
 
 ## Case Study: Hotel Bookings
 
-In this assignment you'll apply the whoel workflow of EDA, explore, clean, and visualize data leading to a meaningful conclusion.  
+In this assignment you'll apply the whole workflow of EDA, explore, clean, and visualize data leading to a meaningful conclusion.  
 
 ## About Dataset:  
-The dataset [Dataset](hotel_bookings.csv) downloaded from kaggle.  
-In this assignment you'll apply everything from this module to a **large, genuinely messy** real-world dataset: **119,390 hotel bookings with 32 columns**.  
+The dataset [Dataset](hotel_bookings.csv) downloaded from kaggle about 'hotel_bookings' containig:     
+ **119,390 rows with 32 columns**.  
 It has 4 columns with missing data (one is ~94% empty!), ~32,000 duplicate rows, dates stored as text, and some physically impossible values.      
   
 

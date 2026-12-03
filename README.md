@@ -1,8 +1,15 @@
 # Exploratory Data Analysis on Hotel Bookings
 
+
 ## Case Study: Hotel Bookings
 
+In this assignment you'll apply the whoel workflow of EDA, explore, clean, and visualize data leading to a meaningful conclusion.  
+
+## About Dataset:  
+The dataset "hotel_bookings.csv" downloaded from kaggle.  
 In this assignment you'll apply everything from this module to a **large, genuinely messy** real-world dataset: **119,390 hotel bookings with 32 columns**.  
+It has 4 columns with missing data (one is ~94% empty!), ~32,000 duplicate rows, dates stored as text, and some physically impossible values.      
+  
 
 ## Libraries used: 
 Main libraries:  
@@ -22,7 +29,7 @@ Check : requirements.txt file
 
 ## conclusion:  
 Drawing conclusion based on the EDA workflow.  
-See the detailed conclusion: Assigmnent2 README  
+See the detailed conclusion: (./Assigmnent2/README.md)  
 
 ## Project Structure:  
 |  

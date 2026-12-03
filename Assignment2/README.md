@@ -18,27 +18,57 @@ Key columns:
 - arrival_date_month:	Month of arrival (text, e.g. "July")
 - adults / children / babies:	Number of guests of each type
 - meal, country, market_segment, customer_type :Categorical descriptors
-- adr: Average Daily Rate (price per night)
-- agent / company: IDs of the booking agent / company (lots of missing)
-- reservation_status_date: Date of the last status change (text)
+- adr: Average Daily Rate (price per night)  
+- agent / company: IDs of the booking agent / company (lots of missing)  
+- reservation_status_date: Date of the last status change (text)  
 
 
-## Libraries used:  
+## Libraries used: 
+Main libraries:  
+pandas  
+numpy  
+matplotlib  
+sklearn   
+seaborn
 Check : requirements.txt file  
 
 ## EDA Workflow:  
 
 1. Exploring / diagnosing the data
-2. Cleaning — missing values, duplicates, wrong data types, invalid values
-3. Visualizing with matplotlib
-4. Manipulating — sorting, filtering, new columns, `groupby`, `pivot_table`, `crosstab`
-5. Drawing conclusions.
+2. Cleaning — missing values, duplicates, wrong data types, invalid values:    
+-  Fill missing values in 'children' column  with `0`  
+-  Fill missing  of `country' column with 'Unknown'  
+-  Convert 'reservation_status_date' from 'text' to a real 'datetime'.  
+-  Convert 'children' from 'float' because of the missing values to 'int'.
+
+- 'adr' column represents price per night, keep only positive values.
+- Drop 'company' and 'agent' columns, having highest percentages of missing values. 
+- Create a new column 'total_guests' = adults + children + babies. drop no guests rows(having no sense).  
+
+3. Visualizing with matplotlib and seaborn  
+- lead time frequency  
+- Monthly booking cancellation rate    
+
+check : plots  
+
+4. Manipulating — sorting, filtering, new columns, `groupby`, `pivot_table`, `crosstab`  
+5. Drawing conclusions.  
+
+## observation:   
+- number of City Hotel bookings that were cancelled :16033 (18.38%)
+- the number of canceled bookings is lower than the number of no canceled bookings for both City Hotels and Resort Hotels, while canceled bookings have the higher 'adr' average (price per night) in both hotel type.  
 
 ## Conclusion:  
 After this detailed Exploratory Data Analysis and result visualization, we can conclude that:    
 
-- cancellation rate changes according different factors (the city hotel has a higher cancellation than resort hotel, maybe we should study the time btw booking and arrival in each hotel type to estimate or better understand possible reasons of cancelling)  
-- bookings before a lomg time lead to a higher cancellation rate, while booking in the same day or few days before are less canceled.
-- usually new guest cancels booking more than an old guest  (repeated guest becomes as a loyal customer or guest)  
+-In both type of hotel :  
+canceled bookings have an average "adr" more then not canceled bookings  
+City Hotel : the difference is about 8.74$ per day  
+Resort Hotel : the difference is about 25.79$ per day   
+ 
+- 'Augest' has the highest average of cancellation rate, 'November' has the lowest.     
+- market segment "Online TA" has the highest estimate revenue, "Complementary" has the lowest.     
+- bookings before a long time lead to a higher cancellation rate, while booking in the same day or few days before are less canceled.  
+- usually new guest cancels booking more than an old guest  (repeated guest becomes as a loyal customer or guest).  
 
 

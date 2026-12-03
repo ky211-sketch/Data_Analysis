@@ -34,7 +34,7 @@ Check : requirements.txt file
 
 ## EDA Workflow:  
 
-1. Exploring / diagnosing the data
+1. Exploring / diagnosing the data  
 2. Cleaning — missing values, duplicates, wrong data types, invalid values:    
 -  Fill missing values in 'children' column  with `0`  
 -  Fill missing  of `country' column with 'Unknown'  

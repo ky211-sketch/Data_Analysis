@@ -48,7 +48,7 @@ Check : requirements.txt file
 3. Visualizing with matplotlib and seaborn  
 - lead time frequency  
 - Monthly booking cancellation rate    
-
+- Number of Bookings per Hotel Type
 check : plots  
 
 4. Manipulating — sorting, filtering, new columns, `groupby`, `pivot_table`, `crosstab`  
